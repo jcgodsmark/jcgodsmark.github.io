@@ -395,6 +395,10 @@ h2 {
 	text-align: center;
 }
 
+.resume1:hover {
+	color: #BD10E0;
+}
+
 .resume:hover {
 	color: #BD10E0;
 }
@@ -596,6 +600,10 @@ small {
 	}
 
 	.resume {
+		display: inline-block;
+	}
+	
+	.resume1 {
 		display: inline-block;
 	}
 
