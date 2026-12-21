@@ -375,6 +375,16 @@ h2 {
 	line-height: 140%;
 }
 
+.resume1 {
+	clear: both;
+	display: block;
+	font-size: 1.4em;
+	padding: 5em 0em 2em 0em;
+	color: black;
+	text-transform:uppercase;
+	text-align: center;
+}
+
 .resume {
 	clear: both;
 	display: block;
