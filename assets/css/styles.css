@@ -36,8 +36,12 @@ img {
 	max-width: 100%;
 }
 
-p {
+p, ul li {
 	line-height: 150%;
+}
+
+ul {
+	List-style: disc;
 }
 
 a {
@@ -482,7 +486,7 @@ h4 {
 	margin: 1em auto;
 }
 
-.work-wrapper p {
+.work-wrapper p, ul li {
 	font-size: 1.2em;
 	padding: .2em 0em;
 }
