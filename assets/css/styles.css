@@ -42,6 +42,7 @@ p, ul li {
 
 ul {
 	List-style: disc;
+	padding: 0em 1.5em;
 }
 
 a {
