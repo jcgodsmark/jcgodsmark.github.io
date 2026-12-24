@@ -424,6 +424,10 @@ h2 {
     text-align: center;
 }
 
+.blogpost:hover {
+	color: #BD10E0;
+}
+
 .bkgrd {
 	background-color: #f3f3f3;
 }
