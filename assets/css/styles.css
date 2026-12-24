@@ -414,6 +414,16 @@ h2 {
 
 /* ===== INDIV WORK  ===== */
 
+.blogpost {
+	clear: both;
+    display: block;
+    font-size: 1.4em;
+    padding: 1em 0em 2em 0em;
+    color: black;
+    text-transform: uppercase;
+    text-align: center;
+}
+
 .bkgrd {
 	background-color: #f3f3f3;
 }
