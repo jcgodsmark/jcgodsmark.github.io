@@ -378,6 +378,7 @@ h2 {
 
 .list-items {
 	line-height: 140%;
+	list-style: none;
 }
 
 .resume1 {
